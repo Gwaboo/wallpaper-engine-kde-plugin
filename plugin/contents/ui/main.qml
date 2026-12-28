@@ -354,6 +354,8 @@ Rectangle {
         repeat: false
         interval: 300
         onTriggered: {
+            // Scene 0 fps handles its own start and pause once it settles.
+            if (background.fps <= 0 && background.wallpaperType === 'scene') return;
             backendLoader.item.pause();
             playTimer.start();
         }

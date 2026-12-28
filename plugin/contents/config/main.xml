@@ -107,7 +107,7 @@
       <default>true</default>
     </entry>
     <entry name="Fps" type="Int">
-      <label>Fps</label>
+      <label>Fps (0 pauses after settling)</label>
       <default>15</default>
     </entry>
     <entry name="SwitchTimer" type="Int">

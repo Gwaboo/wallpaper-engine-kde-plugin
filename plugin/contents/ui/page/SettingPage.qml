@@ -491,7 +491,7 @@ Flickable {
                     Slider {
                         id: sliderFps
                         Layout.fillWidth: true
-                        from: 5
+                        from: 0
                         to: 60
                         stepSize: 1.0
                         snapMode: Slider.SnapOnRelease
@@ -501,7 +501,8 @@ Flickable {
                     Text {
                         Layout.fillWidth: true
                         color: Kirigami.Theme.disabledTextColor
-                        text: "Low: 10, Medium: 15, High: 25, Ultra High: 30"
+                        text: "Low: 10, Medium: 15, High: 25, Ultra High: 30\n"
+                            + "0: render until the scene settles, then pause"
                     }
                 }
 
